@@ -6,7 +6,7 @@ Strategy consultant with a computer engineering degree. I've worked at Oliver Wy
 
 ## Experience
 
-### Associate Manager, Consulting
+### Strategy Consultant, AM
 Oliver Wyman, Saudi Arabia | Jan 2022 - present
 
 - Led a team of 3 junior consultants supporting a ministry's Strategy Management Office. We handled the research, quantitative modeling and dashboard design used to track KPIs and guide policy over a 10-year horizon on 15+ social and economic topics, including pensions, worker rights, poverty measurement and drug abuse prevention.
